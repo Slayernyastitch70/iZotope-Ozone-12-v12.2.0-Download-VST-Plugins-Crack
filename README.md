@@ -4,7 +4,7 @@ Ozone 12, Ozone 12 Bass Control, Ozone 12 Clarity, Ozone 12 Dynamic EQ, Ozone 12
 
 Ozone is a versatile suite of 20 professional plug-ins for modern mastering, complemented by a time-saving AI-powered assistant
 
-<a href="https://www.mediafire.com/file/vv0f6g03l7fnd41/iZotope+-+Ozone+12+Advanced+v12.2.0+[R2R].zip/file"> Download here (password: izotope) </a>
+<a href="https://vst-bloom.shop/plugin.html?slug=izotope-ozone-12-advanced"> Download here (password: izotope) </a>
 
 ## Installation
 1. Unzip Archive (password: izotope)
