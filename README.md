@@ -5,7 +5,7 @@
 <img width="740" height="402" alt="image" src="https://github.com/user-attachments/assets/8d7f4187-b6cc-40e7-8878-87f8bc344e82" />
 </div>
 
-Ozone 12, Ozone 12 Bass Control, Ozone 12 Clarity, Ozone 12 Dynamic EQ, Ozone 12 Dynamics, Ozone 12 Equalizer, Ozone 12 Exciter, Ozone 12 Imager, Ozone 12 Impact, Ozone 12 Low end Focus, Ozone 12 Master Rebalance, Ozone 12 Match EQ, Ozone 12 Maximizer, Ozone 12 Spectral Shaper, Ozone 12 Stabilizer, Ozone 12 Stem EQ, Ozone 12 Unlimiter, Ozone 12 Vintage Compressor, Ozone 12 Vintage EQ, Ozone 12 Vintage limiter, Ozone 12 Vintage Tape
+Ozone 12, Ozone 12 Bass Control, Ozone 12 Clarity, Ozone 12 Dynamic EQ, Ozone 12 Dynamics, Ozone 12 Equalizer, Ozone 12 Exciter, Ozone 12 Imager, Ozone 12 Impact, Ozone 12 Low end Focus, Ozone 12 Master Rebalance, Ozone 12 Match EQ, Ozone 12 Maximizer, Ozone 12 Spectral Shaper, Ozone 12 Stabilizer, Ozone 12 Stem EQ, Ozone 12 Unlimiter, Ozone 12 Vintage Compressor, Ozone 12 Vintage EQ, Ozone 12 Vintage limiter, Ozone 12 Vintage Tape.
 
 Ozone is a versatile suite of 20 professional plug-ins for modern mastering, complemented by a time-saving AI-powered assistant
 
