@@ -16,7 +16,7 @@ Ozone is a versatile suite of 20 professional plug-ins for modern mastering, com
 2. Install Setup Ozone 12 Advanced v12.2.0
 3. Launch your DAW and find plugin, in FL Studio click "manage plugins"
 4. Install Setup Meter Tap 3 v1.0.4
-5. Install is done
+5. Install is done.
 
 <p align="center"> <img width="614" height="562" alt="image" src="https://github.com/user-attachments/assets/4a9be353-56ad-49c1-aff2-f326f336510f" /> </p> <p align="center">
 
