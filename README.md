@@ -1,8 +1,10 @@
-# iZotope - Ozone 12 v12.2.0 / VST Plugin / Izotope VST Download
-## iZotope - Ozone 12 no key, no activation, no registration. Bundle izotope Ozone 12 crack by V.R Team, activated after installation crack
 <div align="center">
 
+# iZotope - Ozone 12 v12.2.0 / VST Plugin / Izotope VST Download
+## iZotope - Ozone 12 no key, no activation, no registration. Bundle izotope Ozone 12 crack by V.R Team, activated after installation crack
+
 <img width="740" height="402" alt="image" src="https://github.com/user-attachments/assets/8d7f4187-b6cc-40e7-8878-87f8bc344e82" />
+
 </div>
 
 Ozone 12, Ozone 12 Bass Control, Ozone 12 Clarity, Ozone 12 Dynamic EQ, Ozone 12 Dynamics, Ozone 12 Equalizer, Ozone 12 Exciter, Ozone 12 Imager, Ozone 12 Impact, Ozone 12 Low end Focus, Ozone 12 Master Rebalance, Ozone 12 Match EQ, Ozone 12 Maximizer, Ozone 12 Spectral Shaper, Ozone 12 Stabilizer, Ozone 12 Stem EQ, Ozone 12 Unlimiter, Ozone 12 Vintage Compressor, Ozone 12 Vintage EQ, Ozone 12 Vintage limiter, Ozone 12 Vintage Tape.
@@ -16,7 +18,7 @@ Ozone is a versatile suite of 20 professional plug-ins for modern mastering, com
 2. Install Setup Ozone 12 Advanced v12.2.0
 3. Launch your DAW and find plugin, in FL Studio click "manage plugins"
 4. Install Setup Meter Tap 3 v1.0.4
-5. Install is done.
+5. Install is done
 
 <p align="center"> <img width="614" height="562" alt="image" src="https://github.com/user-attachments/assets/4a9be353-56ad-49c1-aff2-f326f336510f" /> </p> <p align="center">
 
